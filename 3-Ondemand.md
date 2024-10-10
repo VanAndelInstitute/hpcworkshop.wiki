@@ -1,0 +1,6 @@
+- Logging in 
+- Browsing, editing and downloading files (ondemand)
+- The simplest job (desktop)
+- Using the predefined plugins (Rstudio,etc)
+- Submitting jobs
+- Monintoring status
