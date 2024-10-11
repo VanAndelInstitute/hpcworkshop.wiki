@@ -20,16 +20,13 @@ Lets review the parts of an HPC cluster.
 
 
 
-### Headnodes
+### Headnodes / submitnodes
 
 
 ### Worker nodes
 
 
-### The various types of compute nodes (partitions)
-
-
-### Limits of various partitions
+### The various types of compute nodes (**partitions**) and their limits
 
 
 ### storage 
