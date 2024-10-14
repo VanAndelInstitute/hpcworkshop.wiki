@@ -1,6 +1,8 @@
 ### Shell 
 # Shell is the traditional method for interacting with HPC and Linux
 * Even with ondmand you will need to understand how linux commands work
+* You will probably need to learn linux on your own as you increase your usage of HPC
+* Tons of resources online, just google it. 
 
 # TASK: Lets open a linux shell in multiple ways. 
 * Ondemand Shell
