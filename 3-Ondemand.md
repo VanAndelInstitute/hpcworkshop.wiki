@@ -26,8 +26,8 @@
 * We can submit jobs via the web. 
 ### Task lets submit a job script. 
 
-#!/bin/bash
 ```
+#!/bin/bash
 #SBATCH -n 1
 #SBATCH -p quick
 #SBATCH --job-name=zacks_job
