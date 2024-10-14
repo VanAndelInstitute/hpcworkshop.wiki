@@ -26,5 +26,15 @@
 * We can submit jobs via the web. 
 ### Task lets submit a job script. 
 
+#!/bin/bash
+```
+#SBATCH -n 1
+#SBATCH -p quick
+#SBATCH --job-name=zacks_job
+#SBATCH --time=1:01:00
+
+cd /varidata/researchtemp/hpctmp/your.name/hpc_workshop
+gzip -v /varidata/researchtemp/hpctmp/hpc_workshop/mybigfile.dat
+```
 #  Monitoring status
 ### TASK Lets see the jobs on HPC.
