@@ -30,7 +30,7 @@
 * make sure you copy anything important back to your research storage. 
 
 
-### TASK, lets log into to Ondemand and check the storage out.
+### TASK, lets log into to Ondemand and check the storage out. https://ondemand.hpc.vai.org
 
 # Quotas (viewing your labs free space)
 * you can view your labs storage at: 
