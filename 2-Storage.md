@@ -1,20 +1,20 @@
 # Storage at VAI
 
-###  How Lab storage is laid out at VAI
+#  How Lab storage is laid out at VAI
 
 * Data gets stored on our research storage sytem. 
 * It is visible from all nodes. 
 * Every node sees storage in the same way
 * Data Storage at VAI is organized around labs/groups, not individuals! 
 
-### /home/user.name (not for data)
+# /home/user.name (not for data)
 
 * Every user has a home directory
 * Since data is organized around labs, this personal user directory is tiny and just for minor preferences and administrative files. 
 * All data and tools should be in your Lab storage
 * user storage is only 20GB
 
-### /varidata/research/projects/labname
+# /varidata/research/projects/labname
 
 * this is your main storage
 * for data and tools
@@ -22,7 +22,7 @@
 * every lab gets 20TB and can buy more.
 
 
-### /varidata/researchtemp/hpctmp
+# /varidata/researchtemp/hpctmp
 
 * This is an area of research storage that has no cost, but is not guaranteed to be permanant.
 * as it fills up, things may get automatically deleted. 
@@ -32,7 +32,7 @@
 
 ### TASK, lets log into to Ondemand and check the storage out.
 
-### Quotas (viewing your labs free space)
+# Quotas (viewing your labs free space)
 * you can view your labs storage at: 
    * http://hpc-dashboard.aws.vai.org/storage.html
 * by default only the labs that are getting full are shown on the front page. 
