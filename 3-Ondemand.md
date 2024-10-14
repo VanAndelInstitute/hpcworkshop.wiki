@@ -24,7 +24,7 @@
 
 # Submitting jobs
 * We can submit jobs via the web. 
-# Task lets submit a job script. 
+### Task lets submit a job script. 
 
 #  Monitoring status
-# TASK Lets see the jobs on HPC.
+### TASK Lets see the jobs on HPC.
