@@ -18,7 +18,11 @@ module load bbc2/R/R-4.4.0
 R --version
 ``` 
 
-
 - Submitting jobs
+### TASK: Lets resubmit the previous Job
+
 - Best practices for submit node
+* No actual Work should be done on the submit node!
+
 - Manual VPN and SSH.
+* Connecting from home
