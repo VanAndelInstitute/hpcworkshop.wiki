@@ -37,6 +37,7 @@
    * http://hpc-dashboard.aws.vai.org/storage.html
 * by default only the labs that are getting full are shown on the front page. 
 * but you can view your lab by name and bookmark it.
+* in the event you fill up your home dir, you will get an automated email.
 
 ### Accessing data as a network drive
 * You can also connect to your lab data as a network drive.
