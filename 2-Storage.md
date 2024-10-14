@@ -41,5 +41,5 @@
 ### Accessing data as a network drive
 * You can also connect to your lab data as a network drive.
 * smb://pn.vai.org   on mac
-* \\pn.vai.org.  on windows
+* \\\\pn.vai.org.  on windows
 * This only words on official VAI equipment, best when at VAI.
