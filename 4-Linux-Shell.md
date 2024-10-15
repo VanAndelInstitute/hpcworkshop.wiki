@@ -16,7 +16,7 @@
 ```
 module avail
 module load VARI/slurmPretty
-slurmpretty
+slurmnodez
 R --version
 module load bbc2/R/R-4.4.0
 R --version
