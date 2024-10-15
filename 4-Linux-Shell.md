@@ -4,6 +4,8 @@
 * You will probably need to learn linux on your own as you increase your usage of HPC
 * Tons of resources online, just google it. 
 
+### Review https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
+
 # TASK: Lets open a linux shell in multiple ways. 
 * Ondemand Shell
 * Linux Desktop
