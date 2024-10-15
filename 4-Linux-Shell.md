@@ -22,9 +22,22 @@ R --version
 
 - Submitting jobs
 ### TASK: Lets resubmit the previous Job
+```
+#!/bin/bash
+#SBATCH -n 1
+#SBATCH -p quick
+#SBATCH --job-name=zacks_job
+#SBATCH --time=1:01:00
 
-### Best practices for submit node
+cd /varidata/researchtemp/hpctmp/your.name/hpc_workshop
+gzip -v -d /varidata/researchtemp/hpctmp/hpc_workshop/mybigfile.dat.gz
+
+```
+
+
+### Best practices for submit node and HPC
 * No actual Work should be done on the submit node!
+* dont just leave your interactive jobs idling too long, especially on bigmem and gpu
 
 ## Manual VPN and SSH.
 * Connecting from home
