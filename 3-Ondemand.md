@@ -34,7 +34,7 @@
 #SBATCH --time=1:01:00
 
 cd /varidata/researchtemp/hpctmp/your.name/hpc_workshop
-gzip -v /varidata/researchtemp/hpctmp/hpc_workshop/mybigfile.dat
+gzip -v mybigfile.dat
 ```
 #  Monitoring status
 ### TASK Lets see the jobs on HPC.
