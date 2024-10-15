@@ -24,7 +24,7 @@ R --version
 
 
 - Submitting jobs
-## Lets grab an interactive shell on a compute node
+## TASK: Lets grab an interactive shell on a compute node
 `srun -p quick -t 1:00:00 --pty bash -i`
 
 ### TASK: Lets resubmit the previous Job
