@@ -8,6 +8,7 @@
 
 # TASK: Lets open a linux shell in multiple ways. 
 * Ondemand Shell
+` srun -p quick -w compute146 -t 1:00:00 --pty bash -i`
 * Linux Desktop
 * SSH (using a company laptop at work or with VPN)
 
