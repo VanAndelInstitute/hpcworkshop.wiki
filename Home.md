@@ -1,1 +1,1 @@
-Welcome to the hpcworkshop wiki!
+# http://hpcworkshop.vai.org
