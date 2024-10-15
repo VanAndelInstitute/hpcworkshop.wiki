@@ -8,7 +8,6 @@
 
 # TASK: Lets open a linux shell in multiple ways. 
 * Ondemand Shell
-` srun -p quick -w compute146 -t 1:00:00 --pty bash -i`
 * Linux Desktop
 * SSH (using a company laptop at work or with VPN)
 
@@ -23,7 +22,11 @@ module load bbc2/R/R-4.4.0
 R --version
 ``` 
 
+
 - Submitting jobs
+## Lets grab an interactive shell on a compute node
+`srun -p quick -t 1:00:00 --pty bash -i`
+
 ### TASK: Lets resubmit the previous Job
 ```
 #!/bin/bash
