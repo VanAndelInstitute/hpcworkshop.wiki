@@ -36,7 +36,7 @@ R --version
 #SBATCH --time=1:01:00
 
 cd /varidata/researchtemp/hpctmp/your.name/hpc_workshop
-gzip -v -d /varidata/researchtemp/hpctmp/hpc_workshop/mybigfile.dat.gz
+gzip -v -d mybigfile.dat.gz
 
 ```
 
